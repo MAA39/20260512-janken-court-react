@@ -17,7 +17,7 @@ type Ending = {
 function decideEnding(outcome: PersuasionOutcomeKind, jankenResult: JankenResult): Ending {
   if (outcome === 'win' && jankenResult === 'win') {
     return {
-      title: '🏆 逆転勝訴！',
+      title: '🏆 逆転勝利！',
       variant: 'win',
       body: `黒崎は静かに目を閉じた。\n「…次は、俺が挑戦者だ」\n\n黒崎は意図的に負けの手を選んだ。\nあなたの言葉が、99連勝を止めた。\n\n説得の心理戦、完全勝利。`,
     }
