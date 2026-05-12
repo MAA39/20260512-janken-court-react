@@ -24,7 +24,14 @@ npm run build  # 出力: dist/
 
 ## デプロイ
 
-Cloudflare Pages。SPAフォールバックは `public/_redirects` で設定済み（`/janken` 直叩きにも対応）。
+Cloudflare Workers (Static Assets)。2025-04-08のCloudflare公式blogで新規SPAは Pages ではなく Workers Static Assets が推奨と明言されたため。
+
+```bash
+npm run build
+wrangler deploy
+```
+
+SPAフォールバックは `wrangler.jsonc` の `assets.not_found_handling: "single-page-application"` で設定済み（`/janken` 直叩きで `/index.html` を200で返す）。
 
 ## 関連リポジトリ
 
